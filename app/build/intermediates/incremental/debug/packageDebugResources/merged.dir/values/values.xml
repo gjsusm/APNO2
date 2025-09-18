@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#79BDD9</color>
+    <string name="add_category">Añadir Categoría</string>
+    <string name="add_product">Añadir Producto</string>
+    <string name="add_to_cart">Añadir al Carrito</string>
+    <string name="add_topping">Añadir Topping</string>
+    <string name="address">Dirección</string>
+    <string name="admin">Administración</string>
+    <string name="app_name">IceCreamPOS</string>
+    <string name="cancel">Cancelar</string>
+    <string name="card">Tarjeta</string>
+    <string name="cart">Carrito</string>
+    <string name="cash">Efectivo</string>
+    <string name="category">Categoría</string>
+    <string name="category_name">Nombre de Categoría</string>
+    <string name="clear">Limpiar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="confirm_payment">Confirmar Pago</string>
+    <string name="currency">Moneda</string>
+    <string name="description">Descripción</string>
+    <string name="edit_category">Editar Categoría</string>
+    <string name="edit_product">Editar Producto</string>
+    <string name="edit_role_for">Editar Rol para %1$s</string>
+    <string name="edit_topping">Editar Topping</string>
+    <string name="email">Email</string>
+    <string name="gcm_defaultSenderId" translatable="false">708274510709</string>
+    <string name="generate_sales_report">Generar Reporte de Ventas</string>
+    <string name="google_api_key" translatable="false">AIzaSyBvTa0xELIAvMd9qd-DdgW_kpA-om_poko</string>
+    <string name="google_app_id" translatable="false">1:708274510709:android:ca28773f416f10fe83513c</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBvTa0xELIAvMd9qd-DdgW_kpA-om_poko</string>
+    <string name="google_storage_bucket" translatable="false">apno1-98485.firebasestorage.app</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="manage_categories">Gestionar Categorías</string>
+    <string name="manage_products">Gestionar Productos</string>
+    <string name="manage_toppings">Gestionar Toppings</string>
+    <string name="manage_users">Gestionar Usuarios</string>
+    <string name="max_toppings_included">Número máximo de toppings incluidos</string>
+    <string name="number_of_orders">Número de Pedidos</string>
+    <string name="open">Abrir</string>
+    <string name="open_orders">Pedidos Abiertos</string>
+    <string name="order">Orden</string>
+    <string name="order_on_date">Pedido en %1$s</string>
+    <string name="order_saved_successfully">¡Pedido guardado con éxito!</string>
+    <string name="password">Contraseña</string>
+    <string name="pay">Pagar</string>
+    <string name="price">Precio</string>
+    <string name="product_name">Nombre de Producto</string>
+    <string name="project_id" translatable="false">apno1-98485</string>
+    <string name="quantity">Cantidad</string>
+    <string name="reports">Reportes</string>
+    <string name="save">Guardar</string>
+    <string name="save_order">Guardar Pedido</string>
+    <string name="save_product">Guardar Producto</string>
+    <string name="save_settings">Guardar Configuración</string>
+    <string name="select_end_date">Seleccionar Fecha de Fin</string>
+    <string name="select_start_date">Seleccionar Fecha de Inicio</string>
+    <string name="settings">Configuración</string>
+    <string name="store_name">Nombre de la Tienda</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="table_or_customer_name">Nombre de Mesa o Cliente</string>
+    <string name="tax">Impuestos</string>
+    <string name="tax_id_ruc">ID de Impuestos (RUC)</string>
+    <string name="tax_percent">Porcentaje de Impuesto</string>
+    <string name="topping_name">Nombre del Topping</string>
+    <string name="toppings">Toppings</string>
+    <string name="total">Total</string>
+    <string name="total_sales">Ventas Totales</string>
+    <style name="Theme.IceCreamPOS" parent="android:Theme.Material.Light.NoActionBar">
+        
+    </style>
+</resources>
